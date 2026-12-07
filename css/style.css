@@ -116,7 +116,7 @@ main {
   position: relative;
   left: 25%;
 }
-nav {
+/* nav {
   align-items: center;
   border: 1px solid rgba(39, 170, 170, 0.1);
   box-shadow: 0 4px 30px var(--czern-10);
@@ -124,7 +124,7 @@ nav {
   flex-wrap: wrap;
   justify-content: space-between;
   background-color: var(--biel);
-}
+} */
 #formularz {
   padding: 20px;
   width: 100%;
@@ -217,11 +217,11 @@ h1 {
   font-size: 70px;
   text-align: center;
 }
-header {
+/* header {
   position: sticky;
   top: 0;
   z-index: 100;
-}
+} */
 img {
   border-radius: 10px;
   display: block;
