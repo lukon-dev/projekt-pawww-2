@@ -46,7 +46,7 @@ body {
   margin: 0;
   min-height: 100vh;
 }
-#logo a {
+#logo{
   display: flex;
   align-items: center;
   color: var(--oliwkowy);
@@ -57,7 +57,7 @@ body {
   gap: 10px;
   transition: color 0.7s ease;
 }
-#logo a:hover {
+#logo:hover {
   color: var(--zielony-ciemny);
 }
 
@@ -264,10 +264,6 @@ main > figure{
 #wyroznione a{
   color: #d4e157;
 }
-nav ul {
-  display: flex;
-  justify-content: space-around;
-}
 nav ul li {
   border-radius: 5px;
   list-style: none;
@@ -279,15 +275,9 @@ nav ul li:hover {
   cursor: pointer;
   transform: translateY(-3px);
 }
-nav ul li a {
+.navbar-nav .nav-link {
   color: var(--czern);
-  transition: linear 0.5s;
-  display: block;
   padding: 5px;
-}
-
-nav p {
-  margin-left: 10px;
 }
 footer {
   align-items: center;
@@ -387,11 +377,6 @@ section img:hover {
 #wyroznione:hover {
   transform: scale(1.01);
 }
-.boxes {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-}
 .przepis {
   display: none;
   max-width: 720px;
@@ -475,9 +460,7 @@ section {
   padding: 5px;
   margin: auto;
 }
-.box {
-  margin: 10px;
-}
+
 .kraj {
   display: flex;
   flex-direction: row;
@@ -567,6 +550,19 @@ h2 {
 }
 .porada-karta:hover {
   transform: scale(1.01);
+}
+#najnowsze .card {
+  border: 0;
+  text-align: center;
+  background: transparent;
+}
+
+#najnowsze .card img {
+  width: 100%;
+  max-width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin: 0 auto;
 }
 .box2 details {
   width: 100%;
@@ -685,7 +681,7 @@ h2 {
   nav p {
     margin: 0 0 8px 0;
   }
-  #logo a {
+  #logo{
     font-size: 24px;
   }
   #logo img {
@@ -732,7 +728,7 @@ h2 {
     width: 52px;
     height: 52px;
   }
-  #logo a {
+  #logo{
     font-size: 20px;
   }
   #duze {
