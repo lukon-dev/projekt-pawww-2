@@ -1,3 +1,6 @@
+
+function startFormularz() {
+  if (!document.getElementById("tresc")) return;
 const TRESC = document.getElementById("tresc");
 const BLAD_TRESCI = document.querySelector(".blad-tresci");
 const POPRAWNA_TRESC = document.querySelector(".poprawna-tresc");
@@ -223,5 +226,5 @@ let wyslijFormularz = (e) => {
     e.preventDefault();
   }
 };
-
+FORMULARZ.addEventListener("submit", wyslijFormularz);
 FORMULARZ.addEventListener("submit", wyslijFormularz);
