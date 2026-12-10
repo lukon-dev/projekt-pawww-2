@@ -563,7 +563,7 @@ h2 {
 .porada-karta:hover {
   transform: scale(1.01);
 }
-.tresc{
+#filary .tresc{
   display: none;
 }
 #najnowsze .card {
