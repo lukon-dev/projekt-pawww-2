@@ -671,6 +671,9 @@ h2 {
   font-size: 12px;
   margin-top: 6px;
 }
+.porada-karta h2 {
+  font-size: 1.5em;
+}
 .porada-karta p {
   color: #2c3520;
   line-height: 1.55;
