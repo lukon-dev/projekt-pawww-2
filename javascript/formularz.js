@@ -227,4 +227,4 @@ let wyslijFormularz = (e) => {
   }
 };
 FORMULARZ.addEventListener("submit", wyslijFormularz);
-FORMULARZ.addEventListener("submit", wyslijFormularz);
+}
