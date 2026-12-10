@@ -18,17 +18,13 @@ const CIEKAWOSTKI = [
   "Souvlaki to grecki street food, czyli szaszłyki z grillowanego mięsa podawane na wynos."
 ];
 
-const PRZYCISK_CIEKAWOSTKI = document.getElementById("kraje-ciekawostka-przycisk");
-const TEKST_CIEKAWOSTKI = document.getElementById("kraje-ciekawostka-tekst");
 let ostatniaCiekawostka = -1;
 
-if (PRZYCISK_CIEKAWOSTKI && TEKST_CIEKAWOSTKI) {
-  PRZYCISK_CIEKAWOSTKI.addEventListener("click", () => {
-    let losowa;
-    do {
-      losowa = Math.floor(Math.random() * CIEKAWOSTKI.length);
-    } while (losowa === ostatniaCiekawostka);
-    ostatniaCiekawostka = losowa;
-    TEKST_CIEKAWOSTKI.textContent = CIEKAWOSTKI[losowa];
-  });
-}
+$(document).on("click", "#kraje-ciekawostka-przycisk", () => {
+  let losowa;
+  do {
+    losowa = Math.floor(Math.random() * CIEKAWOSTKI.length);
+  } while (losowa === ostatniaCiekawostka);
+  ostatniaCiekawostka = losowa;
+  document.getElementById("kraje-ciekawostka-tekst").textContent = CIEKAWOSTKI[losowa];
+});
