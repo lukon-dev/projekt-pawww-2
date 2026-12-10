@@ -1,10 +1,12 @@
 document.addEventListener("DOMContentLoaded", startCzasData);
 function startCzasData() {
-  piszData();
-  piszCzas();
-  setInterval(piszCzas, 1000);
+  setInterval(function () {
+    piszData();
+    piszCzas();
+  }, 1000);
 }
 function piszCzas() {
+  if (!document.getElementById("czas")) return;
   let d = new Date();
   let hh = d.getHours();
   let mm = d.getMinutes();
@@ -17,6 +19,7 @@ function piszCzas() {
 }
 
 function piszData() {
+  if (!document.getElementById("data")) return;
   let d = new Date();
   let dd = d.getDate();
   let mm = d.getMonth() + 1;

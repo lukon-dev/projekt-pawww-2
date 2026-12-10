@@ -11,8 +11,10 @@ function ladujPodstrona(strona) {
             }
             return response.text();
         })
-        .then(data => {
+                    .then(data => {
             element.innerHTML = data;
+            piszData();
+            piszCzas();
         })
         .catch(error => {
             element.innerHTML = '<p>Błąd ładowania treści</p>';
