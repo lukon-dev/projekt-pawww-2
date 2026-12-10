@@ -28,61 +28,92 @@
             Słońce w słoiku
           </a>
 
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a
-                href="#index"
-                class="nav-link"
-                onclick="ladujPodstrona('podstrony/glowna.html'); return false;"
-                >Strona główna</a
-              >
-            </li>
-            <li class="nav-item">
-              <a
-                href="#przepisy"
-                class="nav-link"
-                onclick="ladujPodstrona('podstrony/przepisy.html'); return false;"
-                >Przepisy</a
-              >
-            </li>
-            <li class="nav-item">
-              <a
-                href="#kraje"
-                class="nav-link"
-                onclick="ladujPodstrona('podstrony/kraje.html'); return false;"
-                >Kraje</a
-              >
-            </li>
-            <li class="nav-item">
-              <a
-                href="#galeria"
-                class="nav-link"
-                onclick="ladujPodstrona('podstrony/galeria.html'); return false;"
-                >Galeria</a
-              >
-            </li>
-            <li class="nav-item">
-              <a
-                href="#porady"
-                class="nav-link"
-                onclick="ladujPodstrona('podstrony/porady.html'); return false;"
-                >Porady kulinarne</a
-              >
-            </li>
-            <li class="nav-item">
-              <a
-                href="#kontakt"
-                class="nav-link"
-                onclick="ladujPodstrona('podstrony/kontakt.html'); return false;"
-                >Kontakt</a
-              >
-            </li>
-          </ul>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#glowneMenu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="glowneMenu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a
+                  href="#index"
+                  class="nav-link"
+                  onclick="
+                    ladujPodstrona('podstrony/glowna.html');
+                    return false;
+                  "
+                  >Strona główna</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="#przepisy"
+                  class="nav-link"
+                  onclick="
+                    ladujPodstrona('podstrony/przepisy.html');
+                    return false;
+                  "
+                  >Przepisy</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="#kraje"
+                  class="nav-link"
+                  onclick="
+                    ladujPodstrona('podstrony/kraje.html');
+                    return false;
+                  "
+                  >Kraje</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="#galeria"
+                  class="nav-link"
+                  onclick="
+                    ladujPodstrona('podstrony/galeria.html');
+                    return false;
+                  "
+                  >Galeria</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="#porady"
+                  class="nav-link"
+                  onclick="
+                    ladujPodstrona('podstrony/porady.html');
+                    return false;
+                  "
+                  >Porady kulinarne</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  href="#kontakt"
+                  class="nav-link"
+                  onclick="
+                    ladujPodstrona('podstrony/kontakt.html');
+                    return false;
+                  "
+                  >Kontakt</a
+                >
+              </li>
+            </ul>
+          </div>
         </div>
       </nav>
     </header>
-    <main id="content">
-     
+        <main class="container-fluid flex-grow-1">
+      <div class="row">
+        <div class="col-12" id="content"></div>
+      </div>
     </main>
     <footer class="py-4">
       <div class="container">
