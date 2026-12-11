@@ -16,6 +16,7 @@ function ladujPodstrona(strona) {
       piszData();
       piszCzas();
       current = 0;
+      startPorady();
       startFormularz();
     })
     .catch((error) => {
