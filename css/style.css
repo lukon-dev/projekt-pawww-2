@@ -504,7 +504,10 @@ section {
   margin: 12px 0;
   width: 100%;
 }
-
+.navbar-nav .nav-link.active {
+  color: var(--oliwkowy);
+  font-weight: bold;
+}
 section ul li {
   list-style: none;
 }
@@ -681,6 +684,7 @@ legend {
   padding: 0 5px;
   margin-bottom: 0;
 }
+
 .porada-karta p {
   color: #2c3520;
   line-height: 1.55;
