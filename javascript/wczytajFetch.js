@@ -16,8 +16,9 @@ function ladujPodstrona(strona) {
       piszData();
       piszCzas();
       current = 0;
-      startPorady();
       startFormularz();
+      startPorady();
+      startGaleria();
     })
     .catch((error) => {
       element.innerHTML = "<p>Błąd ładowania treści</p>";
