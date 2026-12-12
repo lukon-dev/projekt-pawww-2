@@ -393,11 +393,7 @@ section img:hover {
   display: none;
   max-width: 720px;
   margin: 24px auto;
-  padding: 20px 24px;
-  border-radius: 16px;
   background-color: #f4f7f1;
-  border: 1px solid rgba(0, 0, 0, 0.08);
-  box-shadow: 0 4px 14px rgba(85, 107, 47, 0.08);
   gap: 24px;
 }
 .przepis figure {
@@ -406,10 +402,6 @@ section img:hover {
 }
 .przepis figcaption {
   width: 280px;
-  margin-top: 10px;
-  font-size: 12px;
-  line-height: 1.4;
-  color: #5d6d49;
 }
 .przepis figcaption a {
   color: #395517;
@@ -427,17 +419,6 @@ section img:hover {
 section {
   text-align: center;
 }
-.tresc table {
-  width: 100%;
-  max-width: 360px;
-  border-collapse: collapse;
-}
-.tresc caption {
-  caption-side: top;
-  text-align: left;
-  font-weight: bold;
-  margin-bottom: 8px;
-}
 .tresc h2 {
   margin-top: 0;
   margin-bottom: 10px;
@@ -445,33 +426,7 @@ section {
   color: #4f6336;
 }
 
-.tresc th,
-.tresc td {
-  padding: 6px 10px;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
-  text-align: left;
-}
-.tresc th {
-  font-weight: bold;
-  border-bottom-width: 2px;
-}
-.tresc td:last-child,
-.tresc th:last-child {
-  text-align: right;
-}
 
-.trudnosc {
-  background-color: skyblue;
-  border-radius: 10px;
-  padding: 5px;
-  margin: auto;
-}
-.czas {
-  background-color: rgb(235, 228, 135);
-  border-radius: 10px;
-  padding: 5px;
-  margin: auto;
-}
 
 .kraj {
   display: flex;
@@ -510,29 +465,6 @@ section {
 }
 section ul li {
   list-style: none;
-}
-#prevBtn,
-#nextBtn {
-  width: 56px;
-  height: 38px;
-  margin: 10px;
-  border-radius: 12px;
-  background-color: #f4f7f1;
-  color: #4f6336;
-  border: 1px solid rgba(107, 127, 78, 0.35);
-  box-shadow: 0 2px 6px rgba(85, 107, 47, 0.08);
-  font-size: 18px;
-  transition:
-    background-color 0.2s ease,
-    border-color 0.2s ease,
-    transform 0.2s ease;
-}
-#prevBtn:hover,
-#nextBtn:hover {
-  background-color: #e6edd8;
-  border-color: rgba(79, 99, 54, 0.6);
-  transform: translateY(-1px);
-  cursor: pointer;
 }
 .lista-porad {
   display: flex;
@@ -738,9 +670,7 @@ legend {
   }
   
   .przepis {
-    flex-direction: column;
     align-items: center;
-    padding: 16px;
   }
   .przepis figcaption {
     width: auto;

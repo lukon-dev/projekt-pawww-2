@@ -20,7 +20,15 @@
       <nav class="navbar navbar-expand-md bg-white shadow">
         <div class="container-fluid">
           <!-- pojemnik na całą szerokość, bootstrap układa w nim elementy w rzędzie -->
-          <a href="index.html" class="navbar-brand" id="logo">
+          <a
+            href="#index"
+            class="navbar-brand"
+            id="logo"
+            onclick="
+              ladujPodstrona('podstrony/glowna.html');
+              return false;
+            "
+          >
             <img
               src="img/logo.jpg"
               alt="Logo Słońce w słoiku, słoik z zachodzącym słońcem"
