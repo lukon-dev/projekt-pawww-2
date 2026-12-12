@@ -1,5 +1,5 @@
-<section id="intro">
-  <div id="czasData">
+<section id="intro" class="d-flex flex-column justify-content-center align-items-center text-center w-100 p-3 position-relative">
+  <div id="czasData" class="d-flex flex-column justify-content-center align-items-center rounded-circle position-absolute top-0 end-0">
     <span id="data"></span>
     <span id="czas"></span>
   </div>
@@ -20,13 +20,13 @@
   >
 </section>
 
-<section id="wyroznione">
+<section id="wyroznione" class="d-flex flex-column justify-content-center align-items-center text-center position-relative overflow-hidden rounded-4 mt-3 p-3">
   <h2>A oto nasz przepis tygodnia!</h2>
   <article>
     <header>
       <h3>Klasyczna sałatka grecka (Horiatiki)</h3>
     </header>
-    <figure>
+    <figure class="w-100 my-3">
       <img
         src="img/salatka-grecka.jpg"
         alt="Sałatka grecka z fetą, ogórkiem i pomidorami"
@@ -48,7 +48,7 @@
       sera feta. Wszystko skropione obficie oliwą z pierwszego tłoczenia i
       oprószone oregano.
     </p>
-   <button id="btnSprawdz" onclick="ladujPodstrona('podstrony/przepisy.html')">Sprawdź teraz</button>
+   <button id="btnSprawdz" class="btn" onclick="ladujPodstrona('podstrony/przepisy.html')">Sprawdź teraz</button>
   </article>
 </section>
 
@@ -67,12 +67,12 @@
     ryby i owoce morza.
   </p>
 </section>
-<section id="najnowsze">
-  <div class="container">
+<section id="najnowsze" class="w-100 mt-4">
+  <div class="container-fluid">
     <h2>Najnowsze przepisy</h2>
-    <div class="row g-5">
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="card">
+    <div class="row g-3 justify-content-between">
+      <div class="col-12 col-md-auto">
+        <div class="card border-0 bg-transparent text-center">
           <img
             src="img/spaghetti.jpg"
             alt="Talerz spaghetti z sosem pomidorowym"
@@ -85,8 +85,8 @@
         </div>
       </div>
 
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="card">
+      <div class="col-12 col-md-auto">
+        <div class="card border-0 bg-transparent text-center">
           <img src="img/pizza.jpg" alt="Pizza margherita z bazylią" />
           <div class="card-body">
             <p><strong>Pizza margherita</strong></p>
@@ -96,8 +96,8 @@
         </div>
       </div>
 
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="card">
+      <div class="col-12 col-md-auto">
+        <div class="card border-0 bg-transparent text-center">
           <img src="img/losos.jpg" alt="Pieczony łosoś z cytryną" />
           <div class="card-body">
             <p><strong>Łosoś z cytryną</strong></p>
@@ -109,12 +109,12 @@
     </div>
   </div>
 </section>
-<section id="podroz">
-  <div class="container">
+<section id="podroz" class="w-100 mt-4">
+  <div class="container-fluid">
     <h2>Wyrusz w podróż po smakach</h2>
-    <div class="row g-3">
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="card">
+    <div class="row g-3 justify-content-between">
+      <div class="col-12 col-md-auto">
+        <div class="card border-0 bg-transparent text-center">
           <figure>
             <img
               src="img/wlochy.jpg"
@@ -131,8 +131,8 @@
         </div>
       </div>
 
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="card">
+      <div class="col-12 col-md-auto">
+        <div class="card border-0 bg-transparent text-center">
           <figure>
             <img
               src="img/grecja.jpg"
@@ -149,8 +149,8 @@
         </div>
       </div>
 
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="card">
+      <div class="col-12 col-md-auto">
+        <div class="card border-0 bg-transparent text-center">
           <figure>
             <img
               src="img/hiszpania.jpg"
@@ -169,12 +169,12 @@
     </div>
   </div>
 </section>
-<section id="filary" class="mb-4">
-  <div class="container">
+<section id="filary" class="w-100 mt-4 mb-4">
+  <div class="container-fluid">
     <h3>Główne filary tej kuchni:</h3>
-    <div class="row g-3">
-      <div class="col-12 col-md-6 col-lg-3">
-        <div class="card">
+    <div class="row g-3 justify-content-between">
+      <div class="col-12 col-md-auto">
+        <div class="card border-0 bg-transparent text-center">
           <figure>
             <img
               src="img/filar-oliwa.jpg"
@@ -196,8 +196,8 @@
         </div>
       </div>
 
-      <div class="col-12 col-md-6 col-lg-3">
-        <div class="card">
+      <div class="col-12 col-md-auto">
+        <div class="card border-0 bg-transparent text-center">
           <figure>
             <img
               src="img/filar-warzywa.jpg"
@@ -217,8 +217,8 @@
         </div>
       </div>
 
-      <div class="col-12 col-md-6 col-lg-3">
-        <div class="card">
+      <div class="col-12 col-md-auto">
+        <div class="card border-0 bg-transparent text-center">
           <figure>
             <img
               src="img/filar-ziola.jpg"
@@ -241,8 +241,8 @@
         </div>
       </div>
 
-      <div class="col-12 col-md-6 col-lg-3">
-        <div class="card">
+      <div class="col-12 col-md-auto">
+        <div class="card border-0 bg-transparent text-center">
           <figure>
             <img
               src="img/filar-ryby.jpg"

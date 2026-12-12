@@ -1,11 +1,12 @@
 
-    <main>
+  
       <h1>Kontakt</h1>
-      <section id="formularz">
+      <section id="formularz" class="w-100 p-3">
         <h2>Formularz kontaktowy</h2>
-        <form action="https://webdevbasics.net/scripts/demo.php" method="post">
-          <label for="tresc">Treść wiadomości</label> <br>
+        <form action="https://webdevbasics.net/scripts/demo.php" method="post" class="col-md-8 col-lg-6 mx-auto text-start">
+          <label for="tresc" class="form-label">Treść wiadomości</label>
           <textarea
+            class="form-control"
             name="tresc"
             id="tresc"
             rows="4"
@@ -16,18 +17,18 @@
             <p class="blad-tresci">Pole nie może być puste..</p>
             <span class="poprawna-tresc">✔</span>
           </div>
-          <fieldset>
+          <fieldset class="p-3 my-3">
             <legend>Dane kontaktowe</legend>
-            <label for="imie">Imię:</label>
-            <input type="text" id="imie" name="imie" size="20" required>
+            <label for="imie" class="form-label">Imię:</label>
+            <input type="text" class="form-control" id="imie" name="imie" size="20" required>
             <div>
               <p class="blad-tresci">Pole musi być uzupełnione...</p>
               <span class="poprawna-tresc">✔</span>
             </div>
-            <br>
-            <label for="email">E-mail:</label>
+            <label for="email" class="form-label">E-mail:</label>
             <input
               type="email"
+              class="form-control"
               id="email"
               name="email"
               placeholder="np. jankowalski@gmail.com"
@@ -37,10 +38,10 @@
               <p class="blad-tresci">Pole musi byc uzupelnione...</p>
               <span class="poprawna-tresc">✔</span>
             </div>
-            <br>
-            <label for="tel">Telefon:</label>
+            <label for="tel" class="form-label">Telefon:</label>
             <input
               type="tel"
+              class="form-control"
               id="tel"
               name="tel"
               size="16"
@@ -53,42 +54,49 @@
               <p class="blad-tresci">Pole musi byc uzupelnione...</p>
               <span class="poprawna-tresc">✔</span>
             </div>
-            <br>
           </fieldset>
-          <fieldset>
+          <fieldset class="p-3 my-3">
             <legend>Preferencje kontaktu</legend>
-            <input
-              type="checkbox"
-              name="newsletter"
-              id="newsletter"
-              value="tak"
-           >
-            <label for="newsletter">Chcę dostawać nowe przepisy e-mailem</label>
-            
-            <p>Preferowana pora kontaktu</p>
-            <input
-              type="radio"
-              id="godz1"
-              name="godz"
-              value="08:00-12:00"
-              required
-           >
-            <label for="godz1">8:00 - 12:00</label><br>
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="checkbox"
+                name="newsletter"
+                id="newsletter"
+                value="tak"
+              >
+              <label for="newsletter" class="form-check-label">Chcę dostawać nowe przepisy e-mailem</label>
+            </div>
 
-            <input type="radio" name="godz" id="godz2" value="12:00-18:00">
-            <label for="godz2">12:00 - 18:00</label><br>
-
-            <input
-              type="radio"
-              name="godz"
-              id="godz3"
-              value="18:00-20:00"
-              checked
-           >
-            <label for="godz3">18:00 - 20:00</label>
-            <br>
-            <label for="kuchnia">Kuchnia której dotyczy wiadomość:</label>
-            <select name="kuchnia" id="kuchnia" required>
+            <p class="mt-3 mb-1">Preferowana pora kontaktu</p>
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="radio"
+                id="godz1"
+                name="godz"
+                value="08:00-12:00"
+                required
+              >
+              <label for="godz1" class="form-check-label">8:00 - 12:00</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="godz" id="godz2" value="12:00-18:00">
+              <label for="godz2" class="form-check-label">12:00 - 18:00</label>
+            </div>
+            <div class="form-check mb-3">
+              <input
+                class="form-check-input"
+                type="radio"
+                name="godz"
+                id="godz3"
+                value="18:00-20:00"
+                checked
+              >
+              <label for="godz3" class="form-check-label">18:00 - 20:00</label>
+            </div>
+            <label for="kuchnia" class="form-label">Kuchnia której dotyczy wiadomość:</label>
+            <select name="kuchnia" id="kuchnia" class="form-select" required>
               <option value="">--wybierz--</option>
               <option value="wloska">włoska</option>
               <option value="grecka">grecka</option>
@@ -102,25 +110,27 @@
             </div>
           </fieldset>
 
-          <fieldset>
+          <fieldset class="p-3 my-3">
             <legend>Termin</legend>
 
-            <label for="dataOd">Termin od:</label>
-            <input type="date" name="dataOd" id="dataOd" required>
+            <label for="dataOd" class="form-label">Termin od:</label>
+            <input type="date" class="form-control" name="dataOd" id="dataOd" required>
             <div>
               <p class="blad-tresci">Wybierz datę początkową..</p>
               <span class="poprawna-tresc">✔</span>
             </div>
 
-            <label for="dataDo">Termin do:</label>
-            <input type="date" name="dataDo" id="dataDo" required>
+            <label for="dataDo" class="form-label">Termin do:</label>
+            <input type="date" class="form-control" name="dataDo" id="dataDo" required>
             <div>
               <p class="blad-tresci">Wybierz datę końcową..</p>
               <span class="poprawna-tresc">✔</span>
             </div>
           </fieldset>
-          <input type="submit" value="Wyślij">
-          <input type="reset" value="Anuluj">
+          <div class="text-center">
+            <input type="submit" class="btn m-2" value="Wyślij">
+            <input type="reset" class="btn m-2" value="Anuluj">
+          </div>
         </form>
       </section>
 

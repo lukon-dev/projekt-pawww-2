@@ -14,7 +14,7 @@
     <meta name="author" content="Łukasz Klus" />
     <title>Słońce w słoiku – kuchnia śródziemnomorska</title>
   </head>
-  <body>
+  <body class="d-flex flex-column min-vh-100">
     <header class="sticky-top">
       <!-- nagłówek przykleja się do góry okna przy przewijaniu -->
       <nav class="navbar navbar-expand-md bg-white shadow">
@@ -22,7 +22,7 @@
           <!-- pojemnik na całą szerokość, bootstrap układa w nim elementy w rzędzie -->
           <a
             href="#index"
-            class="navbar-brand"
+            class="navbar-brand d-flex align-items-center gap-2"
             id="logo"
             onclick="
               ladujPodstrona('podstrony/glowna.html');
@@ -119,9 +119,9 @@
         </div>
       </nav>
     </header>
-    <main class="container-fluid flex-grow-1">
+    <main class="container-fluid flex-grow-1 d-flex flex-column justify-content-center">
       <div class="row">
-        <div class="col-12" id="content"></div>
+        <div class="col-12 d-flex flex-column align-items-center" id="content"></div>
       </div>
     </main>
     <footer class="py-4">
