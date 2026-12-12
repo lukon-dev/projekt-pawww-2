@@ -1,7 +1,3 @@
-const PREVBTN = document.getElementById("prevBtn");
-const NEXTBTN = document.getElementById("nextBtn");
-const btnSprawdz = document.querySelector("#btnSprawdz");
-const SALATKAGRECKA = document.getElementById("salatka-grecka");
 let current = 0;
 
 let przesun = () => {
@@ -16,9 +12,6 @@ let przesun = () => {
   PRZEPISY[current].style.display = "flex";
 };
 
-let przekieruj = () => {
-  window.location.href = "podstrony/przepisy.html#salatka-grecka";
-};
 
 let cofnij = () => {
   const PRZEPISY = document.querySelectorAll(".przepis");
@@ -31,11 +24,7 @@ let cofnij = () => {
   }
   PRZEPISY[current].style.display = "flex";
 };
-if (location.hash === "#salatka-grecka") {
-  SALATKAGRECKA.style.display = "flex";
-  PRZEPISY[0].style.display = "none";
-  current = 2;
-}
+
 $(document).on("click", "#nextBtn", przesun);
 $(document).on("click", "#prevBtn", cofnij);
-if (btnSprawdz) btnSprawdz.addEventListener("click", przekieruj);
+
